@@ -1,0 +1,95 @@
+@use "../utilities/variables";
+@use "../utilities/mixins";
+@use "../utilities/animations";
+
+.detalle-evento {
+padding-top: 120px;
+padding-bottom: 80px;
+min-height: 100vh;
+
+@include mixins.fondo-gradiente;
+
+color: variables.$colorsecundario;
+
+animation: fadeUp 0.6s ease;
+
+  /* IMAGEN */
+.img-evento {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+}
+
+  /* TITULO */
+.titulo-detalle {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+  /* INFO */
+p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+  /* DESCRIPCION */
+.descripcion {
+    margin-top: 25px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+  /* BOTONES */
+.btn-cta {
+    @include mixins.boton-base;
+
+    &:hover {
+    transform: translateY(-3px);
+    }
+}
+
+.boton-guardar {
+    @include mixins.boton-base;
+
+    &:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+    }
+}
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+
+.detalle-evento {
+    padding-top: 100px;
+
+    .titulo-detalle {
+    font-size: 1.8rem;
+    text-align: center;
+    }
+
+    p {
+    font-size: 0.9rem;
+    text-align: center;
+    }
+
+    .descripcion {
+    font-size: 1rem;
+    text-align: center;
+    }
+
+    .img-evento {
+    max-width: 280px;
+    }
+
+    .d-flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    }
+}
+
+}

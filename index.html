@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Finde - Home</title>
+
+    <!-- SEO -->
+    <title>Finde | Agenda cultural y eventos en La Plata</title>
+
+    <meta name="description" content="Finde es la agenda cultural de La Plata donde encontrás eventos, recitales, teatro y actividades para disfrutar la cultura platense en un solo lugar.">
+
+    <meta name="keywords" content="agenda cultural La Plata, eventos en La Plata, que hacer en La Plata, cultura platense, recitales La Plata, teatro La Plata">
 
     <!-- BOOTSTRAP -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -16,34 +22,55 @@
 
 <!-- NAVBAR -->
 <header>
-<nav class="navbar navbar-expand-lg fixed-top">
+<nav class="navbar navbar-expand-md fixed-top">
 <div class="container">
 
-    <!-- LOGO FINDE-->
-    <a class="navbar-brand" href="#">
+    <!-- LOGO -->
+    <a class="navbar-brand" href="index.html">
     <img src="Assets/logos/logo_finde_less_saturated.png" alt="Logo Finde">
     </a>
 
+    <!-- BOTON CELULAR -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+
     <!-- MENU -->
-    <div class="ms-auto d-flex gap-4">
-    <a href="#" class="nav-link">EVENTOS</a>
-    <a href="#" class="nav-link">USUARIO</a>
+    <div class="collapse navbar-collapse" id="menu">
+    <div class="ms-auto d-flex flex-column flex-md-row align-items-end align-items-md-center gap-3">
+
+        <a href="./pages/eventos.html" class="nav-link">EVENTOS</a>
+
+        <div class="dropdown">
+        <a class="nav-link usuario-btn" href="#" data-bs-toggle="dropdown">
+            USUARIO
+        </a>
+
+        <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="./pages/cuenta.html">Cuenta</a></li>
+            <li><a class="dropdown-item" href="./pages/mi-agenda.html">Mi agenda</a></li>
+            <li><a class="dropdown-item" href="#">Cerrar sesión</a></li>
+        </ul>
+        </div>
+
+    </div>
     </div>
 
 </div>
 </nav>
+
 </header>
 
-<!-- SLOGAN -->
+<!-- PORTADA -->
 <main>
-<section class="hero d-flex flex-column align-items-center justify-content-center text-center">
+<section class="portada d-flex flex-column align-items-center justify-content-center text-center">
 
 <h1>
-    LA CULTURA <span class="highlight">PLATENSE</span><br>
+    LA CULTURA <span class="destacado">PLATENSE</span><br>
     TODA EN UN SOLO LUGAR
 </h1>
 
-<a href="#" class="btn-cta mt-4">VER EVENTOS</a>
+<a href="./pages/eventos.html" class="boton-principal">VER EVENTOS</a>
 
 </section>
 </main>
@@ -54,14 +81,17 @@
 <img src="Assets/logos/logo_finde_less_saturated.png" alt="Logo Finde" class="logo-finde">
 
 <div class="redes mb-3">
-    <img src="Assets/logos/instagram.png" alt="Instagram">
-    <img src="Assets/logos/facebook.png" alt="Facebook">
-    <img src="Assets/logos/whatsapp.png" alt="WhatsApp">
+    <img src="Assets/logos/instagram.png" alt="Instagram de Finde">
+    <img src="Assets/logos/facebook.png" alt="Facebook de Finde">
+    <img src="Assets/logos/whatsapp.png" alt="WhatsApp de Finde">
 </div>
 
 <p class="copyright">© 2026 Finde. Todos los derechos reservados</p>
 
 </footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

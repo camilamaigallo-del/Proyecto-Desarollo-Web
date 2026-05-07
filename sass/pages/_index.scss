@@ -1,0 +1,69 @@
+@use "../utilities/variables";
+@use "../utilities/mixins";
+@use "../utilities/animations";
+
+/* RESET */
+body {
+margin: 0;
+padding-top: 80px;
+font-family: variables.$fuenteprincipal;
+background-color: variables.$colorfondo;
+}
+
+/* PORTADA */
+.portada {
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+
+background:
+    radial-gradient(circle at 20% 30%, rgba(variables.$colorsecundario, 0.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(variables.$colorprincipal, 0.15), transparent 40%),
+    variables.$colorfondo;
+
+h1 {
+    color: variables.$colorsecundario;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 800;
+
+    /* animación */
+    animation: fadeUp 0.6s ease 0.2s;
+}
+}
+
+.destacado {
+color: variables.$colorprincipal;
+}
+
+/* BOTON BASE */
+.boton-base {
+background-color: variables.$colorprincipal;
+color: white;
+padding: 12px 28px;
+border-radius: 10px;
+font-weight: 700;
+text-decoration: none;
+border: none;
+}
+
+/* BOTON PRINCIPAL */
+.boton-principal {
+@extend .boton-base;
+
+transition: 0.3s;
+
+&:hover {
+    transform: translateY(-3px);
+}
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+.hero h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    padding: 0 15px;
+    text-align: center;
+}
+}

@@ -1,0 +1,83 @@
+@use "../utilities/variables";
+@use "../utilities/mixins";
+@use "../utilities/animations";
+
+.pagina-eventos {
+padding-top: 100px;
+min-height: 100vh;
+padding-bottom: 60px;
+
+@include mixins.fondo-gradiente;
+
+color: variables.$colorsecundario;
+
+.grilla-eventos {
+    max-width: 980px;
+    margin: 0 auto;
+}
+}
+
+.titulo-eventos {
+margin-bottom: 40px;
+}
+
+/* BUSCADOR */
+.buscador-container {
+margin-bottom: 40px;
+margin-top: 10px;
+}
+
+.buscador-wrapper {
+display: flex;
+justify-content: center;
+}
+
+.buscador {
+display: flex;
+align-items: center;
+width: 100%;
+max-width: 700px;
+
+input {
+    @include mixins.input;
+
+    padding: 16px; /* sobrescribe */
+    border-radius: 12px 0 0 12px;
+    border: 1px solid rgba(variables.$colorsecundario, 0.2);
+    font-family: variables.$fuenteprincipal;
+
+    &:focus {
+    border-color: variables.$colorsecundario;
+    box-shadow: 0 0 0 2px rgba(variables.$colorsecundario, 0.2);
+    }
+}
+
+button {
+padding: 16px 22px;
+border: none;
+background-color: variables.$colorprincipal;
+color: white;
+border-radius: 0 12px 12px 0;
+
+&:hover {
+    background-color: #e14b2f;
+}
+}
+}
+
+/* CARDS */
+.card-evento {
+display: block;
+border-radius: 16px;
+overflow: hidden;
+
+  /* animación */
+animation: fadeUp 0.5s ease;
+}
+
+.card-evento img {
+width: 100%;
+aspect-ratio: 3 / 4.5;
+object-fit: cover;
+display: block;
+}

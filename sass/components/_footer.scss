@@ -1,0 +1,38 @@
+@use "../utilities/variables";
+
+.footer {
+background: variables.$colorfooter;
+color: white;
+padding: 50px 20px;
+text-align: center;
+
+.logo-finde {
+    height: 100px;
+    margin-bottom: 20px;
+}
+
+.redes img {
+    height: 32px;
+    margin: 0 12px;
+}
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+.footer {
+    padding: 30px 15px;
+
+    .logo-finde {
+    height: 70px;
+    }
+
+    .redes img {
+    height: 24px;
+    margin: 0 8px;
+    }
+
+    p {
+    font-size: 12px;
+    }
+}
+}

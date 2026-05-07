@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+$fuenteprincipal: League Spartan, sans-serif;
+
+$colorprincipal: #ff5a3c;
+$colorsecundario: #1f5a85;
+$colorfondo:#f2f2f2;
+$colorfooter: #0d0d0d; 
+
+body {
+margin: 0;
+padding-top: 80px;
+font-family: $fuenteprincipal;
+background-color: $colorfondo;
+}

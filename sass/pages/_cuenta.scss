@@ -1,0 +1,30 @@
+@use "../utilities/variables";
+@use "../utilities/mixins";
+
+.pagina-cuenta {
+padding-top: 100px;
+min-height: 100vh;
+padding-bottom: 60px;
+color: variables.$colorsecundario;
+}
+
+.formulario {
+max-width: 550px;
+margin: 0 auto;
+
+@include mixins.card;
+
+input {
+    @include mixins.input;
+}
+}
+
+/* CHECKBOX */
+.form-check {
+@include mixins.flex-between;
+
+.form-check-input {
+    width: 18px;
+    height: 18px;
+}
+}

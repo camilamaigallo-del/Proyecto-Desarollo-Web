@@ -1,0 +1,52 @@
+@use "../utilities/variables";
+@use "../utilities/mixins";
+@use "../utilities/animations";
+
+.pagina-mi-agenda {
+padding-top: 100px;
+min-height: 100vh;
+padding-bottom: 60px;
+
+@include mixins.fondo-gradiente;
+
+color: variables.$colorsecundario;
+
+animation: fadeUp 0.5s ease;
+}
+
+.calendario {
+display: grid;
+grid-template-columns: repeat(7, 1fr);
+gap: 12px;
+
+.dia {
+    text-align: center;
+    font-weight: 700;
+    color: variables.$colorprincipal;
+}
+
+.fecha {
+    @include mixins.card;
+
+    height: 100px;
+    padding: 10px;
+    font-weight: 700;
+}
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+.calendario {
+    gap: 6px;
+
+    .fecha {
+    height: 60px;
+    font-size: 0.75rem;
+    padding: 5px;
+    }
+
+    .dia {
+    font-size: 0.65rem;
+    }
+}
+}
